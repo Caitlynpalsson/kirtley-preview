@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#121316">
+<meta name="robots" content="noindex, nofollow">
+<title>George E. Kirtley, DDS · Smiles by George · Cosmetic Dentistry, Carmel IN</title>
+<meta name="description" content="Dr. George Kirtley is accredited by both the American and British Academies of Cosmetic Dentistry, an international lecturer, and the designer of Envision A Smile.">
+<meta property="og:title" content="George E. Kirtley, DDS · Smiles by George · Cosmetic Dentistry, Carmel IN">
+<meta property="og:description" content="Dr. George Kirtley is accredited by both the American and British Academies of Cosmetic Dentistry, an international lecturer, and the designer of Envision A Smile.">
+<style>
+@font-face{font-family:"DM Serif Display";font-weight:400;font-style:normal;font-display:swap;src:url(fonts/dmserif-400.woff2) format("woff2")}
+@font-face{font-family:"DM Serif Display";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/dmserif-400i.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400 600;font-style:normal;font-display:swap;src:url(fonts/inter-400.woff2) format("woff2")}
+
+:root{--r:18px;--btn-r:999px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans),system-ui,sans-serif;font-size:16px;line-height:1.65;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+h1,h2,h3,.stat b,.big-phone,.price b{font-family:var(--serif),Georgia,serif;font-weight:var(--serif-w,500);line-height:1.08;letter-spacing:var(--serif-ls,-.01em);font-variant-numeric:lining-nums}
+a{color:inherit}
+img{max-width:100%}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+.eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:var(--btn-r);background:var(--brand);color:var(--on-brand,#fff);text-decoration:none;font-weight:500;font-size:15px;border:1px solid var(--brand);transition:background .2s,transform .2s;text-align:center;line-height:1.25}
+.btn:hover{background:var(--brand-d);border-color:var(--brand-d);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:var(--on-brand,#fff)}
+header{position:sticky;top:0;z-index:20;background:var(--header-bg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{font-family:var(--serif),serif;font-size:19px;line-height:1.1;text-decoration:none;color:var(--ink)}
+.brand small{display:block;font-family:var(--sans),sans-serif;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav.links{display:none;gap:28px;font-size:14px}
+nav.links a{text-decoration:none;color:var(--muted)}
+nav.links a:hover{color:var(--brand)}
+.nav .short{display:inline}.nav .long{display:none}
+.nav .btn{min-height:42px;padding:0 20px;font-size:14px}
+.hero{padding:44px 0 64px;position:relative;overflow:hidden;background:var(--hero-bg,transparent)}
+.hero::before{content:"";position:absolute;right:-180px;top:-160px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,var(--glow) 0,transparent 68%)}
+.hero-grid{display:grid;gap:36px;position:relative}
+.hero h1{font-size:clamp(40px,8.6vw,76px);margin:14px 0 18px}
+.hero h1 em{color:var(--brand);font-style:italic}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.creds{margin-top:22px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.portrait{position:relative;justify-self:center;width:min(300px,76vw)}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:var(--pr);border:1px solid var(--accent);opacity:.6}
+.portrait img{position:relative;display:block;width:100%;height:auto;border-radius:var(--pr);aspect-ratio:4/5;object-fit:cover;object-position:var(--pp,50% 20%);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.portrait figcaption{position:relative;margin-top:30px;font-size:13px;color:var(--muted);text-align:center}
+.hero.dark{--muted:var(--dark-muted);color:#fff}
+.hero.dark h1 em{color:var(--accent)}
+.hero.dark .btn{background:var(--accent);border-color:var(--accent);color:var(--on-accent,#111)}
+.hero.dark .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.hero.dark .btn.ghost:hover{background:#fff;color:#111}
+.hero.dark .eyebrow{color:var(--accent)}
+.strip{background:var(--strip-bg);color:var(--strip-ink)}
+.strip-grid{display:grid;gap:0}
+.stat{padding:26px 4px;border-bottom:1px solid rgba(255,255,255,.14)}
+.stat:last-child{border-bottom:0}
+.stat b{display:block;font-size:44px;line-height:1;color:#fff}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--strip-muted);max-width:26em}
+section{padding:72px 0}
+.sec-head{max-width:40em;margin-bottom:36px}
+.sec-head h2{font-size:clamp(34px,6vw,52px);margin:10px 0 14px}
+.sec-head p{color:var(--muted)}
+.two{display:grid;gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.card h3{font-size:28px;margin-bottom:10px}
+.card p{color:var(--muted);font-size:15px}
+.card blockquote{margin-top:14px;padding-left:16px;border-left:2px solid var(--accent);font-size:15px;color:var(--ink);font-style:italic}
+.card ul{list-style:none;margin-top:14px;display:grid;gap:8px;font-size:15px;color:var(--ink)}
+.card li{padding-left:22px;position:relative}
+.card li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:1px;background:var(--accent)}
+.services{background:var(--paper);border-block:1px solid var(--line)}
+.svc-list{display:grid;gap:0;grid-template-columns:1fr}
+.svc-list li{list-style:none;padding:15px 0;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:baseline;font-size:16px}
+.svc-list li i{font-style:normal;font-family:var(--serif),serif;color:var(--accent);font-size:18px;min-width:26px}
+.photo-band{padding:0}
+.photo-band figure{position:relative}
+.photo-band img{display:block;width:100%;height:clamp(240px,42vw,520px);object-fit:cover;object-position:var(--band-pos,50% 40%)}
+.photo-band figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 0 22px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-size:15px}
+.photo-band figcaption b{display:block;font-family:var(--serif),serif;font-weight:var(--serif-w,500);font-size:clamp(24px,4vw,36px);line-height:1.15}
+.feature{display:grid;gap:30px;align-items:center}
+.feature img{width:100%;max-width:360px;justify-self:center;border-radius:var(--r);box-shadow:0 24px 50px -24px rgba(0,0,0,.45)}
+.about-grid{display:grid;gap:36px}
+.about p{color:var(--muted);margin-bottom:16px}
+.about p.big{font-family:var(--serif),serif;font-size:clamp(25px,4.2vw,33px);line-height:1.25;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips span{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-size:13px;color:var(--brand)}
+.timeline{display:grid;gap:0}
+.timeline div{padding:16px 0;border-bottom:1px solid var(--line);font-size:15px}
+.timeline b{display:block;font-weight:600;color:var(--ink)}
+.timeline span{color:var(--muted)}
+.mini{display:flex;gap:16px;align-items:center;margin-top:22px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
+.mini img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 20%}
+.mini p{margin:0;font-size:14px}
+.visit{background:var(--strip-bg);color:var(--strip-ink)}
+.visit .eyebrow{color:var(--accent-on-dark)}
+.visit h2{color:#fff}
+.visit-grid{display:grid;gap:30px}
+.visit p,.visit li{color:var(--strip-muted)}
+.big-phone{display:block;font-size:clamp(40px,9vw,64px);color:#fff;text-decoration:none;line-height:1.1;margin:6px 0 18px}
+.info{display:grid;gap:18px}
+.info div{border-top:1px solid rgba(255,255,255,.16);padding-top:14px;color:var(--strip-muted)}
+.info small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-on-dark);margin-bottom:4px}
+.info a{color:#fff;text-underline-offset:3px;overflow-wrap:anywhere}
+.visit .btn{background:#fff;color:var(--strip-bg);border-color:#fff}
+.visit .btn:hover{background:var(--accent-on-dark);border-color:var(--accent-on-dark)}
+.claim-cta{background:var(--bg);border-top:1px solid var(--line);text-align:center;padding:72px 0}
+.claim-cta h2{font-size:clamp(32px,5.5vw,48px);margin:10px 0 12px}
+.claim-cta p{color:var(--muted);max-width:34em;margin:0 auto 26px}
+footer{padding:30px 0 90px;font-size:13px;color:var(--muted)}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+.sticky-call{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;box-shadow:0 12px 30px -10px rgba(0,0,0,.55)}
+@media(min-width:760px){
+ .nav .short{display:none}.nav .long{display:inline}.brand{font-size:22px}.brand small{font-size:10px;letter-spacing:.16em}
+ body{font-size:17px}
+ nav.links{display:flex}
+ .hero{padding:80px 0 96px}
+ .hero-grid{grid-template-columns:1.25fr .75fr;align-items:center;gap:60px}
+ .strip-grid{grid-template-columns:repeat(3,1fr);gap:40px}
+ .stat{border-bottom:0;border-right:1px solid rgba(255,255,255,.14);padding:38px 28px 38px 0}
+ .stat:last-child{border-right:0}
+ .two{grid-template-columns:1fr 1fr}
+ .svc-list{grid-template-columns:1fr 1fr;column-gap:56px}
+ .feature{grid-template-columns:.8fr 1.2fr;gap:60px}
+ .about-grid{grid-template-columns:1.1fr .9fr;gap:70px}
+ .visit-grid{grid-template-columns:1fr 1fr;gap:70px}
+ section{padding:100px 0}
+ .sticky-call{display:none}
+ footer{padding-bottom:34px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+img{-webkit-user-drag:none;user-drag:none}
+.expired{display:none;min-height:100vh;place-items:center;text-align:center;padding:40px 20px}
+.expired h1{font-size:clamp(34px,6vw,54px);margin-bottom:14px}
+.expired p{color:var(--muted)}
+html.is-expired body>*{display:none!important}
+html.is-expired body>.expired{display:grid!important}
+html.is-expired body{-webkit-user-select:auto;user-select:auto}
+.eh-tag{position:fixed;left:12px;bottom:12px;z-index:40;font-family:var(--sans),sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:rgba(255,255,255,.9);border:1px solid var(--line);border-radius:999px;padding:5px 11px;pointer-events:none;box-shadow:0 6px 18px -8px rgba(0,0,0,.35)}
+@media(max-width:759px){.eh-tag{left:10px;bottom:76px}}
+.eh-tag.claim-tag{bottom:12px}
+html.is-expired .eh-tag,html.is-expired .eh-pop{display:none!important}
+.eh-tag a{color:var(--brand);text-underline-offset:2px;pointer-events:auto}
+.eh-pop{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(15,15,20,.52);backdrop-filter:blur(3px)}
+.eh-pop.open{display:flex}
+.eh-card{position:relative;width:min(440px,100%);background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:38px 28px 30px;text-align:center;box-shadow:0 30px 70px -20px rgba(0,0,0,.45);color:var(--ink)}
+.eh-card .eyebrow{display:block;margin-bottom:10px}
+.eh-card h2{font-size:clamp(30px,6vw,38px);margin-bottom:12px}
+.eh-card p{color:var(--muted);font-size:15px;margin-bottom:22px}
+.eh-card .btn{width:100%;margin-top:10px}
+.eh-x{position:absolute;top:10px;right:12px;width:38px;height:38px;border-radius:50%;border:0;background:transparent;color:var(--muted);font-size:26px;line-height:1;cursor:pointer}
+.eh-x:hover{background:var(--line);color:var(--ink)}
+.eh-card .eh-secondary,.eh-card .eh-meet{display:inline-block;margin-top:16px;font-size:14px;color:var(--brand);text-underline-offset:3px}
+.eh-dot{color:var(--muted);font-size:14px}
+
+:root{--serif:"DM Serif Display";--serif-w:400;--serif-ls:0;--sans:"Inter";--bg:#F5F4F1;--paper:#FFFFFF;--ink:#141518;--muted:#5E6066;--brand:#1B1C20;--brand-d:#000000;--accent:#B89A6A;--on-accent:#141518;--line:#E3E0D9;--strip-bg:#1B1C20;--strip-ink:#F1EEE8;--strip-muted:#B9BBC1;--accent-on-dark:#D8BE8F;--glow:rgba(184,154,106,.22);--hero-bg:#121316;--dark-muted:#B9BBC1;--header-bg:rgba(245,244,241,.94);--pr:6px;--btn-r:6px;--r:10px}
+
+.portrait img{aspect-ratio:3/4;object-position:50% 25%}.hero.dark::before{background:radial-gradient(circle,rgba(184,154,106,.25) 0,transparent 68%)}
+</style>
+</head>
+<body>
+<div class="eh-tag"><span>Preview by Edit Haus</span> · <a href="https://the-edit-haus.com" target="_blank" rel="noopener">Meet the team</a></div>
+<div class="eh-pop" id="eh-pop" role="dialog" aria-modal="true" aria-labelledby="eh-title">
+ <div class="eh-card">
+  <button class="eh-x" id="eh-x" type="button" aria-label="Close">&times;</button>
+  <span class="eyebrow">Made for you by Edit Haus</span>
+  <h2 id="eh-title">Like what you see?</h2>
+  <p>This site was made for you, Dr. Kirtley.</p>
+  <a class="btn" id="eh-call" href="#">Book a complimentary 15-minute call</a>
+  <a class="eh-secondary" id="eh-claim" href="claim/">Make it yours</a>
+  <span class="eh-dot"> · </span><a class="eh-meet" href="https://the-edit-haus.com" target="_blank" rel="noopener">Meet the team</a>
+ </div>
+</div>
+<div class="expired"><div><h1>This preview has expired.</h1><p>Contact Edit Haus to bring it back.</p></div></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top">George E. Kirtley, DDS<small>Smiles by George · Carmel, Indiana</small></a>
+  <nav class="links" aria-label="Main">
+   <a href="#credentials">Credentials</a>
+   <a href="#veneers">Veneers</a>
+   <a href="#teaching">Teaching</a>
+   <a href="#services">Treatments</a>
+   <a href="#visit">Visit</a>
+  </nav>
+  <a class="btn" href="tel:+13178757645"><span class="long">Call (317) 875-7645</span><span class="short">Call us</span></a>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero dark">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">Carmel, Indiana · Cosmetic &amp; restorative dentistry</span>
+   <h1>Smiles designed by a <em>teacher of dentists.</em></h1>
+   <p class="lead">Dr. George Kirtley has practiced cosmetic dentistry since 1985. He lectures internationally on smile design and teaches dentists how to perfect their cosmetic skills, and his smile creations have graced magazine covers here and abroad.</p>
+   <div class="cta">
+    <a class="btn" href="tel:+13178757645">Book a Consultation · (317) 875-7645</a>
+    <a class="btn ghost" href="#teaching">See his teaching</a>
+   </div>
+   <p class="creds">DDS · Accredited, AACD · Accredited, BACD</p>
+  </div>
+  <figure class="portrait">
+   <img src="img/dr-kirtley.jpg" width="300" height="375" alt="Dr. George E. Kirtley">
+   
+  </figure>
+ </div>
+</div>
+
+<div class="strip" id="credentials">
+ <div class="wrap strip-grid">
+  <div class="stat"><b>Since 1985</b><span>In cosmetic dentistry, with patients from across the United States and Europe.</span></div>
+  <div class="stat"><b>AACD + BACD</b><span>Accredited by both the American and British Academies of Cosmetic Dentistry.</span></div>
+  <div class="stat"><b>16 countries</b><span>Dentists in 16 countries use Envision A Smile, the imaging software he designed.</span></div>
+ </div>
+</div>
+
+<section id="veneers">
+ <div class="wrap">
+  <div class="sec-head">
+   <span class="eyebrow">Porcelain veneers</span>
+   <h2>A tailor made smile.</h2>
+   <p>Wafer thin shells of porcelain, made to any size and shape, with surface details that look natural next to your own teeth.</p>
+  </div>
+  <div class="two">
+   <div class="card"><h3>Hand crafted veneers</h3><p>Dr. Kirtley believes no single veneer system fits everyone. He works with some of the world's best ceramists to hand craft each individual veneer.</p><blockquote>"The most important part of my work is communication, and making sure I fully understand what my patients want so I can create a smile that is perfect."</blockquote></div>
+   <div class="card"><h3>See your smile first</h3><p>With Envision A Smile, the imaging software Dr. Kirtley developed, you can preview your new smile before treatment starts: longer, shorter, straighter or whiter.</p><ul><li>Digital smile preview</li><li>Designed around your face</li><li>Hundreds of smiles crafted</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<div class="photo-band" aria-label="Dr. George Kirtley"><figure><img src="img/kirtley-wide.jpg" alt="Dr. George Kirtley"><figcaption><div class="wrap"><b>World class cosmetic dentistry.</b>Consultations with Dr. Kirtley in Carmel, Indiana.</div></figcaption></figure></div>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="sec-head">
+   <span class="eyebrow">Treatments</span>
+   <h2>Cosmetic and restorative care.</h2>
+   <p>Every treatment is planned with the same eye for smile design.</p>
+  </div>
+  <ul class="svc-list">
+   <li><i>01</i>Smile makeovers</li>
+   <li><i>02</i>Porcelain veneers</li>
+   <li><i>03</i>Crowns and bridges</li>
+   <li><i>04</i>Dental implants</li>
+   <li><i>05</i>Tooth whitening</li>
+   <li><i>06</i>Sedation</li>
+   <li><i>07</i>General dentistry</li>
+   <li><i>08</i>Sleep apnea</li>
+   <li><i>09</i>Cosmetic imaging</li>
+   <li><i>10</i>Dentures</li>
+   <li><i>11</i>Hygiene</li>
+  </ul>
+ </div>
+</section>
+
+<section id="results">
+ <div class="wrap feature">
+  <img src="img/smile.jpg" alt="Porcelain veneer smile by Dr. Kirtley">
+  <div>
+   <span class="eyebrow">Smile gallery</span>
+   <div class="sec-head" style="margin-bottom:0"><h2>The dentist behind hundreds of beautiful smiles.</h2><p style="margin-bottom:12px">Porcelain laminate veneers, dental implants and cosmetic dentures, each one crafted to look like it belongs to you.</p><p style="margin-bottom:12px">His work has been featured in NewBeauty, Indianapolis Monthly and More magazine.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap about-grid">
+  <div>
+   <span class="eyebrow">Teaching &amp; lecturing</span>
+   <h2 style="font-size:clamp(34px,6vw,52px);margin:10px 0 18px">A leader in smile design.</h2>
+   <p class="big">Dr. Kirtley is part of The Aesthetic Advantage, the leading cosmetic teaching institution, at the Rosenthal Institute in New York City.</p>
+   <p>His lectures have taken him to London, Paris, Stockholm and throughout the United States as a guest of cosmetic dental societies. He has written for Dentistry Today and Contemporary Esthetics and Restorative Practice, on topics from diastema closure to smile design.</p>
+   <p>A native of Indiana, Dr. Kirtley earned his Doctorate in Dental Science at Indiana University.</p>
+   <div class="chips"><span>AACD Accredited</span><span>BACD Accredited</span><span>The Aesthetic Advantage</span><span>International lecturer</span><span>Published author</span></div>
+
+  </div>
+  <div class="timeline">
+   <div><b>1985</b><span>Begins his work in cosmetic dentistry</span></div>
+   <div><b>Accredited</b><span>American Academy of Cosmetic Dentistry</span></div>
+   <div><b>Accredited</b><span>British Academy of Cosmetic Dentistry</span></div>
+   <div><b>Envision A Smile</b><span>Award winning smile imaging software, used in 16 countries</span></div>
+   <div><b>The Aesthetic Advantage</b><span>Part of the teaching institution at the Rosenthal Institute, New York City</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap visit-grid">
+  <div>
+   <span class="eyebrow">Visit</span>
+   <h2 style="font-size:clamp(34px,6vw,52px);margin:10px 0 14px">Call to book your consultation.</h2>
+   <p>See the possibilities of your new smile at our office in Carmel.</p>
+   <a class="big-phone" href="tel:+13178757645">(317) 875-7645</a>
+   <a class="btn" href="tel:+13178757645">Book a Consultation</a>
+  </div>
+  <div class="info">
+   <div><small>Office</small>George E. Kirtley, DDS<br>10485 N. Michigan Road, Suite 150<br>Carmel, IN 46032</div>
+   <div><small>Phone</small><a href="tel:+13178757645">(317) 875-7645</a></div>
+   <div><small>Patients</small>From all over the United States and Europe</div>
+  </div>
+ </div>
+</section>
+
+<section class="claim-cta">
+ <div class="wrap">
+  <span class="eyebrow">Like what you see?</span>
+  <h2>Make this site yours.</h2>
+  <p>This is a preview of your new homepage. If you love it, you can claim the full site right here.</p>
+  <a class="btn" href="claim/">Make this site yours</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="row"><span>© George E. Kirtley, DDS · Smiles by George</span><span class="note">Preview concept by Edit Haus</span></div>
+ </div>
+</footer>
+<a class="btn sticky-call" href="tel:+13178757645">Book a Consultation · (317) 875-7645</a>
+
+<script>
+// ===== BOOKING LINK FOR "Book a complimentary 15-minute call": swap the mailto for a Calendly link later =====
+const BOOKING_URL = "mailto:edithausagency@gmail.com?subject=Book%20a%20call%20about%20my%20new%20website&body=Hi%20Caty%20and%20Hannah%2C%20I%27d%20love%20to%20chat.%20Good%20times%20for%20me%20are%3A%20";
+// ==========================================================================================================
+(function(){
+  var EXPIRES_AT = new Date("2027-01-01T00:00:00-05:00"); // end of Dec 31, 2026, Indiana (Eastern) time
+  if (new Date() >= EXPIRES_AT) { document.documentElement.classList.add("is-expired"); return; }
+  document.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+  document.addEventListener("dragstart", function(e){ e.preventDefault(); });
+  document.addEventListener("copy", function(e){ e.preventDefault(); });
+  var track = !/^(localhost|127\.)/.test(location.hostname);
+  function count(key){ if(!track) return; try { fetch("https://abacus.jasoncameron.dev/hit/edithaus-kirtley/" + key, {mode:"cors", keepalive:true}).catch(function(){}); } catch(e){} }
+  count("home");
+
+  var pop = document.getElementById("eh-pop");
+  document.getElementById("eh-call").href = BOOKING_URL;
+  var shown = false;
+  try { shown = sessionStorage.getItem("eh-pop-shown") === "1"; } catch(e){}
+  function openPop(){
+    if (shown) return;
+    shown = true;
+    try { sessionStorage.setItem("eh-pop-shown", "1"); } catch(e){}
+    pop.classList.add("open");
+  }
+  function closePop(){ pop.classList.remove("open"); }
+  document.getElementById("eh-x").addEventListener("click", closePop);
+  pop.addEventListener("click", function(e){ if (e.target === pop) closePop(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closePop(); });
+  document.getElementById("eh-claim").addEventListener("click", function(){ count("popup-claim"); });
+
+  setTimeout(openPop, 20000);
+  function onScroll(){
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    if (max > 0 && (window.scrollY / max) >= 0.5) { openPop(); window.removeEventListener("scroll", onScroll); }
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+
+  // Any click on a site link or button opens the pop-up instead (except inside the pop-up).
+  document.addEventListener("click", function(e){
+    var t = e.target.closest && e.target.closest("a, button");
+    if (!t || pop.contains(t) || t.closest(".eh-tag")) return;
+    e.preventDefault();
+    e.stopPropagation();
+    if (shown && !pop.classList.contains("open")) { pop.classList.add("open"); } else { openPop(); }
+  }, true);
+})();
+</script>
+</body>
+</html>
